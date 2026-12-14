@@ -1,0 +1,1 @@
+{"manifest_version":3,"name":"Toonflow Canvas","version":"0.1.0","description":"Bảng vẽ 2D cục bộ cho kịch bản, tư liệu và góc máy.","background":{"service_worker":"launch.js"},"action":{"default_title":"Mở Toonflow Canvas"}}
